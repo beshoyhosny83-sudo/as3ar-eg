@@ -1,1 +1,15 @@
-{"data":"aW1wb3J0IHsgcmVhZFN1Yiwgd3JpdGVTdWIgfSBmcm9tICcuLi9saWIvc3RvcmUubWpzJzsKaW1wb3J0IHsgY29uZmlybVBhZ2UgfSBmcm9tICcuLi9saWIvbWFpbC5tanMnOwoKZXhwb3J0IGRlZmF1bHQgYXN5bmMgZnVuY3Rpb24gaGFuZGxlcihyZXEsIHJlcykgewogIGNvbnN0IHQgPSBTdHJpbmcoKHJlcS5xdWVyeSAmJiByZXEucXVlcnkudCkgfHwgJycpLnRyaW0oKTsKICByZXMuc2V0SGVhZGVyKCdDb250ZW50LVR5cGUnLCAndGV4dC9odG1sOyBjaGFyc2V0PXV0Zi04Jyk7CiAgcmVzLnNldEhlYWRlcignQ2FjaGUtQ29udHJvbCcsICduby1zdG9yZScpOwogIGlmICghL15bYS1mMC05XXsxNiw2NH0kLy50ZXN0KHQpKSByZXR1cm4gcmVzLnN0YXR1cyg0MDApLnNlbmQoY29uZmlybVBhZ2UoZmFsc2UpKTsKICBjb25zdCBzdWIgPSBhd2FpdCByZWFkU3ViKHQpLmNhdGNoKCgpID0+IG51bGwpOwogIGlmICghc3ViKSByZXR1cm4gcmVzLnN0YXR1cyg0MDQpLnNlbmQoY29uZmlybVBhZ2UoZmFsc2UpKTsKICBzdWIuY29uZmlybWVkID0gdHJ1ZTsKICBzdWIuY29uZmlybWVkX2F0ID0gbmV3IERhdGUoKS50b0lTT1N0cmluZygpOwogIGF3YWl0IHdyaXRlU3ViKHN1Yik7CiAgcmV0dXJuIHJlcy5zdGF0dXMoMjAwKS5zZW5kKGNvbmZpcm1QYWdlKHRydWUpKTsKfQo="}
+import { readSub, writeSub } from '../lib/store.mjs';
+import { confirmPage } from '../lib/mail.mjs';
+
+export default async function handler(req, res) {
+  const t = String((req.query && req.query.t) || '').trim();
+  res.setHeader('Content-Type', 'text/html; charset=utf-8');
+  res.setHeader('Cache-Control', 'no-store');
+  if (!/^[a-f0-9]{16,64}$/.test(t)) return res.status(400).send(confirmPage(false));
+  const sub = await readSub(t).catch(() => null);
+  if (!sub) return res.status(404).send(confirmPage(false));
+  sub.confirmed = true;
+  sub.confirmed_at = new Date().toISOString();
+  await writeSub(sub);
+  return res.status(200).send(confirmPage(true));
+}

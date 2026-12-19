@@ -1,1 +1,61 @@
-{"data":"Ly8gUE9TVCB7IGVtYWlsLCBpZHNbXSB9IC0+IGRvdWJsZSBvcHQtaW4gY29uZmlybWF0aW9uIGVtYWlsLgppbXBvcnQgeyByZWFkSnNvbiwgdG9rZW5Gb3IsIHJlYWRTdWIsIHdyaXRlU3ViIH0gZnJvbSAnLi4vbGliL3N0b3JlLm1qcyc7CmltcG9ydCB7IHNlbmRNYWlsLCBjb25maXJtRW1haWwsIG1haWxFbmFibGVkIH0gZnJvbSAnLi4vbGliL21haWwubWpzJzsKaW1wb3J0IHsgRFJFQU0sIEJJS0VTIH0gZnJvbSAnLi4vbGliL2NhdGFsb2cubWpzJzsKCmNvbnN0IEtOT1dOID0gbmV3IFNldChbLi4uRFJFQU0ubWFwKGQgPT4gZC5pZCksIC4uLkJJS0VTLm1hcChiID0+IGIuaWQpXSk7CmNvbnN0IEVNQUlMX1JFID0gL15bXlxzQF0rQFteXHNAXStcLlthLXpdezIsfSQvaTsKCmV4cG9ydCBkZWZhdWx0IGFzeW5jIGZ1bmN0aW9uIGhhbmRsZXIocmVxLCByZXMpIHsKICBpZiAocmVxLm1ldGhvZCAhPT0gJ1BPU1QnKSByZXR1cm4gcmVzLnN0YXR1cyg0MDUpLmpzb24oeyBvazogZmFsc2UsIG1lc3NhZ2U6ICdQT1NUIG9ubHknIH0pOwogIGlmICghbWFpbEVuYWJsZWQoKSkgcmV0dXJuIHJlcy5zdGF0dXMoNTAzKS5qc29uKHsgb2s6IGZhbHNlLCBtZXNzYWdlOiAn2KfZhNiq2YbYqNmK2YfYp9iqINio2KfZhNil2YrZhdmK2YQg2YXYtCDZhdiq2KfYrdipINiv2YTZiNmC2KrZii4nIH0pOwogIGxldCBib2R5ID0gcmVxLmJvZHk7CiAgaWYgKHR5cGVvZiBib2R5ID09PSAnc3RyaW5nJykgewogICAgdHJ5IHsKICAgICAgYm9keSA9IEpTT04ucGFyc2UoYm9keSk7CiAgICB9IGNhdGNoIHsKICAgICAgYm9keSA9IHt9OwogICAgfQogIH0KICBib2R5ID0gYm9keSB8fCB7fTsKICBjb25zdCBlbWFpbCA9IFN0cmluZyhib2R5LmVtYWlsIHx8ICcnKS50cmltKCkudG9Mb3dlckNhc2UoKTsKICBjb25zdCBpZHMgPSBBcnJheS5pc0FycmF5KGJvZHkuaWRzKSA/IGJvZHkuaWRzLm1hcChTdHJpbmcpLmZpbHRlcihpZCA9PiBLTk9XTi5oYXMoaWQpKS5zbGljZSgwLCA2MCkgOiBbXTsKICBpZiAoIUVNQUlMX1JFLnRlc3QoZW1haWwpIHx8IGVtYWlsLmxlbmd0aCA+IDEyMCkgewogICAgcmV0dXJuIHJlcy5zdGF0dXMoNDAwKS5qc29uKHsgb2s6IGZhbHNlLCBtZXNzYWdlOiAn2KfZg9iq2Kgg2KXZitmF2YrZhCDYtdit2YrYrS4nIH0pOwogIH0KICBpZiAoIWlkcy5sZW5ndGgpIHsKICAgIHJldHVybiByZXMuc3RhdHVzKDQwMCkuanNvbih7IG9rOiBmYWxzZSwgbWVzc2FnZTogJ9in2K3Zgdi4INij2KzZh9iy2Kkg2YHZiiDYp9mE2YXZgdi22YTYqSDYp9mE2KPZiNmELicgfSk7CiAgfQogIGNvbnN0IHRva2VuID0gdG9rZW5Gb3IoZW1haWwpOwogIGNvbnN0IGV4aXN0aW5nID0gYXdhaXQgcmVhZFN1Yih0b2tlbikuY2F0Y2goKCkgPT4gbnVsbCk7CiAgY29uc3Qgc3RhdGUgPSBhd2FpdCByZWFkSnNvbigncHJpY2VzL3N0YXRlLmpzb24nKS5jYXRjaCgoKSA9PiBudWxsKTsKICBjb25zdCBwcmljZXMgPSAoc3RhdGUgJiYgc3RhdGUucHJpY2VzKSB8fCB7fTsKICBjb25zdCBzZWVuID0geyAuLi4oKGV4aXN0aW5nICYmIGV4aXN0aW5nLnNlZW4pIHx8IHt9KSB9OwogIGlkcy5mb3JFYWNoKGlkID0+IHsKICAgIGlmIChwcmljZXNbaWRdID4gMCkgc2VlbltpZF0gPSBwcmljZXNbaWRdOwogIH0pOwogIGNvbnN0IHN1YiA9IHsKICAgIGVtYWlsLAogICAgdG9rZW4sCiAgICBpZHMsCiAgICBjb25maXJtZWQ6IGV4aXN0aW5nID8gISFleGlzdGluZy5jb25maXJtZWQgOiBmYWxzZSwKICAgIGNyZWF0ZWQ6IChleGlzdGluZyAmJiBleGlzdGluZy5jcmVhdGVkKSB8fCBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCksCiAgICB1cGRhdGVkOiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCksCiAgICBzZWVuCiAgfTsKICBhd2FpdCB3cml0ZVN1YihzdWIpOwogIGlmICghc3ViLmNvbmZpcm1lZCkgewogICAgdHJ5IHsKICAgICAgYXdhaXQgc2VuZE1haWwoeyB0bzogZW1haWwsIC4uLmNvbmZpcm1FbWFpbCh7IHRva2VuIH0pIH0pOwogICAgfSBjYXRjaCAoZSkgewogICAgICByZXR1cm4gcmVzLnN0YXR1cyg1MDIpLmpzb24oeyBvazogZmFsc2UsIG1lc3NhZ2U6ICfZhdmC2K/YsdmG2KfYtCDZhtio2LnYqiDYp9mE2KXZitmF2YrZhCDYr9mE2YjZgtiq2YouINis2LHZkdioINiq2KfZhtmKINio2LnYryDYtNmI2YrYqS4nIH0pOwogICAgfQogIH0KICByZXR1cm4gcmVzLnN0YXR1cygyMDApLmpzb24oewogICAgb2s6IHRydWUsCiAgICBwZW5kaW5nOiAhc3ViLmNvbmZpcm1lZCwKICAgIG1lc3NhZ2U6IHN1Yi5jb25maXJtZWQKICAgICAgPyAn2KfYqtiz2KzZhNiqIOKckyDZh9mG2KjZhNi62YMg2YTZiCDYs9i52LEg2KzZh9in2LIg2YXZhiDYp9mE2YXZgdi22YTYqSDZhtiy2YQuJwogICAgICA6ICfYqNi52KrZhtin2YTZgyDYpdmK2YXZitmEINmB2YrZhyDZhNmK2YbZgyDYqtij2YPZitiv2Iwg2KfZgdiq2K3ZhyDYudi02KfZhiDYp9mE2KrZhtio2YrZh9in2Kog2KrYtNiq2LrZhC4nCiAgfSk7Cn0K"}
+// POST { email, ids[] } -> double opt-in confirmation email.
+import { readJson, tokenFor, readSub, writeSub } from '../lib/store.mjs';
+import { sendMail, confirmEmail, mailEnabled } from '../lib/mail.mjs';
+import { DREAM, BIKES } from '../lib/catalog.mjs';
+
+const KNOWN = new Set([...DREAM.map(d => d.id), ...BIKES.map(b => b.id)]);
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i;
+
+export default async function handler(req, res) {
+  if (req.method !== 'POST') return res.status(405).json({ ok: false, message: 'POST only' });
+  if (!mailEnabled()) return res.status(503).json({ ok: false, message: 'التنبيهات بالإيميل مش متاحة دلوقتي.' });
+  let body = req.body;
+  if (typeof body === 'string') {
+    try {
+      body = JSON.parse(body);
+    } catch {
+      body = {};
+    }
+  }
+  body = body || {};
+  const email = String(body.email || '').trim().toLowerCase();
+  const ids = Array.isArray(body.ids) ? body.ids.map(String).filter(id => KNOWN.has(id)).slice(0, 60) : [];
+  if (!EMAIL_RE.test(email) || email.length > 120) {
+    return res.status(400).json({ ok: false, message: 'اكتب إيميل صحيح.' });
+  }
+  if (!ids.length) {
+    return res.status(400).json({ ok: false, message: 'احفظ أجهزة في المفضلة الأول.' });
+  }
+  const token = tokenFor(email);
+  const existing = await readSub(token).catch(() => null);
+  const state = await readJson('prices/state.json').catch(() => null);
+  const prices = (state && state.prices) || {};
+  const seen = { ...((existing && existing.seen) || {}) };
+  ids.forEach(id => {
+    if (prices[id] > 0) seen[id] = prices[id];
+  });
+  const sub = {
+    email,
+    token,
+    ids,
+    confirmed: existing ? !!existing.confirmed : false,
+    created: (existing && existing.created) || new Date().toISOString(),
+    updated: new Date().toISOString(),
+    seen
+  };
+  await writeSub(sub);
+  if (!sub.confirmed) {
+    try {
+      await sendMail({ to: email, ...confirmEmail({ token }) });
+    } catch (e) {
+      return res.status(502).json({ ok: false, message: 'مقدرناش نبعت الإيميل دلوقتي. جرّب تاني بعد شوية.' });
+    }
+  }
+  return res.status(200).json({
+    ok: true,
+    pending: !sub.confirmed,
+    message: sub.confirmed
+      ? 'اتسجلت ✓ هنبلغك لو سعر جهاز من المفضلة نزل.'
+      : 'بعتنالك إيميل فيه لينك تأكيد، افتحه عشان التنبيهات تشتغل.'
+  });
+}

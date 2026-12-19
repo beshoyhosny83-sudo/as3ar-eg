@@ -1,1 +1,22 @@
-{"data":"Ly8gUHVibGljOiB0b2RheSdzIHdhdGNoZWQgcHJpY2VzICsgd2hpY2ggb25lcyBkcm9wcGVkLgppbXBvcnQgeyByZWFkSnNvbiB9IGZyb20gJy4uL2xpYi9zdG9yZS5tanMnOwppbXBvcnQgeyBtYWlsRW5hYmxlZCB9IGZyb20gJy4uL2xpYi9tYWlsLm1qcyc7CgpleHBvcnQgZGVmYXVsdCBhc3luYyBmdW5jdGlvbiBoYW5kbGVyKHJlcSwgcmVzKSB7CiAgcmVzLnNldEhlYWRlcignQWNjZXNzLUNvbnRyb2wtQWxsb3ctT3JpZ2luJywgJyonKTsKICByZXMuc2V0SGVhZGVyKCdDYWNoZS1Db250cm9sJywgJ3B1YmxpYywgcy1tYXhhZ2U9OTAwLCBzdGFsZS13aGlsZS1yZXZhbGlkYXRlPTg2NDAwJyk7CiAgbGV0IHN0YXRlID0gbnVsbDsKICB0cnkgewogICAgc3RhdGUgPSBhd2FpdCByZWFkSnNvbigncHJpY2VzL3N0YXRlLmpzb24nKTsKICB9IGNhdGNoIChlKSB7CiAgICBzdGF0ZSA9IG51bGw7CiAgfQogIHJlcy5zdGF0dXMoMjAwKS5qc29uKHsKICAgIGFzX29mOiAoc3RhdGUgJiYgc3RhdGUuYXNfb2YpIHx8IG51bGwsCiAgICBjaGVja2VkX2F0OiAoc3RhdGUgJiYgc3RhdGUuY2hlY2tlZF9hdCkgfHwgbnVsbCwKICAgIGNvdW50OiBzdGF0ZSAmJiBzdGF0ZS5wcmljZXMgPyBPYmplY3Qua2V5cyhzdGF0ZS5wcmljZXMpLmxlbmd0aCA6IDAsCiAgICBwcmljZXM6IChzdGF0ZSAmJiBzdGF0ZS5wcmljZXMpIHx8IHt9LAogICAgZHJvcHM6IChzdGF0ZSAmJiBzdGF0ZS5kcm9wcykgfHwge30sCiAgICBlbWFpbDogbWFpbEVuYWJsZWQoKQogIH0pOwp9Cg=="}
+// Public: today's watched prices + which ones dropped.
+import { readJson } from '../lib/store.mjs';
+import { mailEnabled } from '../lib/mail.mjs';
+
+export default async function handler(req, res) {
+  res.setHeader('Access-Control-Allow-Origin', '*');
+  res.setHeader('Cache-Control', 'public, s-maxage=900, stale-while-revalidate=86400');
+  let state = null;
+  try {
+    state = await readJson('prices/state.json');
+  } catch (e) {
+    state = null;
+  }
+  res.status(200).json({
+    as_of: (state && state.as_of) || null,
+    checked_at: (state && state.checked_at) || null,
+    count: state && state.prices ? Object.keys(state.prices).length : 0,
+    prices: (state && state.prices) || {},
+    drops: (state && state.drops) || {},
+    email: mailEnabled()
+  });
+}

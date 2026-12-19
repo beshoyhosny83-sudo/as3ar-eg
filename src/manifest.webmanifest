@@ -1,1 +1,18 @@
-{"data":"ewogICJuYW1lIjogItij2LPYudin2LEg2KfZhNij2KzZh9iy2KkiLAogICJzaG9ydF9uYW1lIjogItij2LPYudin2LEg2KfZhNij2KzZh9iy2KkiLAogICJkZXNjcmlwdGlvbiI6ICLYo9iz2LnYp9ixINin2YTZhdmI2KjYp9mK2YTYp9iqINmI2KfZhNmE2KfYqNiq2YjYqNin2Kog2YHZiiDZhdi12LHYjCDZhdit2K/Yq9ipINmD2YQg2YrZiNmF2Iwg2YXYuSDYqtmG2KjZitmHINmE2YXYpyDYp9mE2LPYudixINmK2YbYstmELiIsCiAgImxhbmciOiAiYXIiLAogICJkaXIiOiAicnRsIiwKICAic3RhcnRfdXJsIjogIi8iLAogICJzY29wZSI6ICIvIiwKICAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwKICAib3JpZW50YXRpb24iOiAicG9ydHJhaXQiLAogICJiYWNrZ3JvdW5kX2NvbG9yIjogIiNmNWY3ZmEiLAogICJ0aGVtZV9jb2xvciI6ICIjZjVmN2ZhIiwKICAiaWNvbnMiOiBbCiAgICB7ICJzcmMiOiAiL3B3YS9pY29uLTE5Mi5wbmciLCAic2l6ZXMiOiAiMTkyeDE5MiIsICJ0eXBlIjogImltYWdlL3BuZyIsICJwdXJwb3NlIjogImFueSIgfSwKICAgIHsgInNyYyI6ICIvcHdhL2ljb24tNTEyLnBuZyIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55IiB9LAogICAgeyAic3JjIjogIi9wd2EvaWNvbi1tYXNrYWJsZS01MTIucG5nIiwgInNpemVzIjogIjUxMng1MTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJtYXNrYWJsZSIgfQogIF0KfQo="}
+{
+  "name": "أسعار الأجهزة",
+  "short_name": "أسعار الأجهزة",
+  "description": "أسعار الموبايلات واللابتوبات في مصر، محدثة كل يوم، مع تنبيه لما السعر ينزل.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f7fa",
+  "theme_color": "#f5f7fa",
+  "icons": [
+    { "src": "/pwa/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/pwa/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/pwa/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

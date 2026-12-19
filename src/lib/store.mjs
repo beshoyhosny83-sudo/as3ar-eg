@@ -1,1 +1,119 @@
-{"data":"Ly8gU3RvcmFnZTogYSBwcml2YXRlIFZlcmNlbCBCbG9iIHN0b3JlIGluIHByb2R1Y3Rpb24sIG9uZSBsb2NhbCBKU09OIGZpbGUgd2hlbiBMT0NBTF9TVEFURV9ESVIgaXMgc2V0IChsb2NhbCB0ZXN0cyBvbmx5KS4KaW1wb3J0IGNyeXB0byBmcm9tICdub2RlOmNyeXB0byc7CmltcG9ydCBmcyBmcm9tICdub2RlOmZzJzsKaW1wb3J0IHBhdGggZnJvbSAnbm9kZTpwYXRoJzsKCmNvbnN0IEhBU19CTE9CID0gISFwcm9jZXNzLmVudi5CTE9CX1JFQURfV1JJVEVfVE9LRU47CmNvbnN0IExPQ0FMID0gcHJvY2Vzcy5lbnYuTE9DQUxfU1RBVEVfRElSIHx8ICcnOwpsZXQgc2RrID0gbnVsbDsKYXN5bmMgZnVuY3Rpb24gYmxvYigpIHsKICBpZiAoIXNkaykgc2RrID0gYXdhaXQgaW1wb3J0KCdAdmVyY2VsL2Jsb2InKTsKICByZXR1cm4gc2RrOwp9CgpmdW5jdGlvbiBsb2NhbEZpbGUoKSB7CiAgcmV0dXJuIHBhdGguam9pbihMT0NBTCwgJ3N0YXRlLmpzb24nKTsKfQpmdW5jdGlvbiBsb2NhbFJlYWQoKSB7CiAgdHJ5IHsKICAgIHJldHVybiBKU09OLnBhcnNlKGZzLnJlYWRGaWxlU3luYyhsb2NhbEZpbGUoKSwgJ3V0ZjgnKSk7CiAgfSBjYXRjaCB7CiAgICByZXR1cm4ge307CiAgfQp9CmZ1bmN0aW9uIGxvY2FsV3JpdGUobWFwKSB7CiAgZnMubWtkaXJTeW5jKExPQ0FMLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KTsKICBmcy53cml0ZUZpbGVTeW5jKGxvY2FsRmlsZSgpLCBKU09OLnN0cmluZ2lmeShtYXApKTsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHJlYWRKc29uKHBhdGhuYW1lKSB7CiAgaWYgKCFIQVNfQkxPQikgewogICAgaWYgKCFMT0NBTCkgcmV0dXJuIG51bGw7CiAgICBjb25zdCBtYXAgPSBsb2NhbFJlYWQoKTsKICAgIHJldHVybiBPYmplY3QucHJvdG90eXBlLmhhc093blByb3BlcnR5LmNhbGwobWFwLCBwYXRobmFtZSkgPyBtYXBbcGF0aG5hbWVdIDogbnVsbDsKICB9CiAgY29uc3QgeyBnZXQgfSA9IGF3YWl0IGJsb2IoKTsKICBsZXQgZ290ID0gbnVsbDsKICB0cnkgewogICAgZ290ID0gYXdhaXQgZ2V0KHBhdGhuYW1lLCB7IGFjY2VzczogJ3ByaXZhdGUnLCB1c2VDYWNoZTogZmFsc2UgfSk7CiAgfSBjYXRjaCB7CiAgICByZXR1cm4gbnVsbDsKICB9CiAgaWYgKCFnb3QgfHwgIWdvdC5zdHJlYW0pIHJldHVybiBudWxsOwogIGNvbnN0IHRleHQgPSBhd2FpdCBuZXcgUmVzcG9uc2UoZ290LnN0cmVhbSkudGV4dCgpOwogIHRyeSB7CiAgICByZXR1cm4gSlNPTi5wYXJzZSh0ZXh0KTsKICB9IGNhdGNoIHsKICAgIHJldHVybiBudWxsOwogIH0KfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHdyaXRlSnNvbihwYXRobmFtZSwgb2JqKSB7CiAgaWYgKCFIQVNfQkxPQikgewogICAgaWYgKCFMT0NBTCkgdGhyb3cgbmV3IEVycm9yKCdubyBzdG9yYWdlIGNvbmZpZ3VyZWQnKTsKICAgIGNvbnN0IG1hcCA9IGxvY2FsUmVhZCgpOwogICAgbWFwW3BhdGhuYW1lXSA9IG9iajsKICAgIGxvY2FsV3JpdGUobWFwKTsKICAgIHJldHVybjsKICB9CiAgY29uc3QgeyBwdXQgfSA9IGF3YWl0IGJsb2IoKTsKICBhd2FpdCBwdXQocGF0aG5hbWUsIEpTT04uc3RyaW5naWZ5KG9iaiksIHsKICAgIGFjY2VzczogJ3ByaXZhdGUnLAogICAgYWRkUmFuZG9tU3VmZml4OiBmYWxzZSwKICAgIGFsbG93T3ZlcndyaXRlOiB0cnVlLAogICAgY29udGVudFR5cGU6ICdhcHBsaWNhdGlvbi9qc29uJwogIH0pOwp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gbGlzdEpzb24ocHJlZml4KSB7CiAgaWYgKCFIQVNfQkxPQikgewogICAgaWYgKCFMT0NBTCkgcmV0dXJuIFtdOwogICAgY29uc3QgbWFwID0gbG9jYWxSZWFkKCk7CiAgICByZXR1cm4gT2JqZWN0LmtleXMobWFwKQogICAgICAuZmlsdGVyKGsgPT4gay5zdGFydHNXaXRoKHByZWZpeCkpCiAgICAgIC5tYXAoayA9PiAoeyBwYXRobmFtZTogaywgZGF0YTogbWFwW2tdIH0pKTsKICB9CiAgY29uc3QgeyBsaXN0LCBnZXQgfSA9IGF3YWl0IGJsb2IoKTsKICBjb25zdCBvdXQgPSBbXTsKICBsZXQgY3Vyc29yOwogIGRvIHsKICAgIGNvbnN0IHBhZ2UgPSBhd2FpdCBsaXN0KHsgcHJlZml4LCBjdXJzb3IsIGxpbWl0OiAxMDAwIH0pOwogICAgZm9yIChjb25zdCBiIG9mIHBhZ2UuYmxvYnMpIHsKICAgICAgdHJ5IHsKICAgICAgICBjb25zdCBnb3QgPSBhd2FpdCBnZXQoYi5wYXRobmFtZSwgeyBhY2Nlc3M6ICdwcml2YXRlJywgdXNlQ2FjaGU6IGZhbHNlIH0pOwogICAgICAgIGlmICghZ290IHx8ICFnb3Quc3RyZWFtKSBjb250aW51ZTsKICAgICAgICBjb25zdCBkYXRhID0gSlNPTi5wYXJzZShhd2FpdCBuZXcgUmVzcG9uc2UoZ290LnN0cmVhbSkudGV4dCgpKTsKICAgICAgICBvdXQucHVzaCh7IHBhdGhuYW1lOiBiLnBhdGhuYW1lLCBkYXRhIH0pOwogICAgICB9IGNhdGNoIHsKICAgICAgICAvKiBza2lwIHVucmVhZGFibGUgYmxvYiAqLwogICAgICB9CiAgICB9CiAgICBjdXJzb3IgPSBwYWdlLmN1cnNvcjsKICB9IHdoaWxlIChjdXJzb3IpOwogIHJldHVybiBvdXQ7Cn0KCi8vIFN1YnNjcmliZXJzIGxpdmUgYXQgc3Vicy88c2FsdEhhc2g+Lzx0b2tlbj4uanNvbjogdGhlIHBhdGggaXRzZWxmIGlzIHVuZ3Vlc3NhYmxlLCBhbmQgdGhlIHN0b3JlIGlzIHByaXZhdGUuCmNvbnN0IFNBTFQgPSBwcm9jZXNzLmVudi5TVUJTX1NBTFQgfHwgJ2xvY2FsLWRldi1zYWx0JzsKZnVuY3Rpb24gc2FsdEhhc2goKSB7CiAgcmV0dXJuIGNyeXB0by5jcmVhdGVIYXNoKCdzaGEyNTYnKS51cGRhdGUoJ3N1YnN8JyArIFNBTFQpLmRpZ2VzdCgnaGV4Jykuc2xpY2UoMCwgMTYpOwp9CmV4cG9ydCBmdW5jdGlvbiB0b2tlbkZvcihlbWFpbCkgewogIHJldHVybiBjcnlwdG8uY3JlYXRlSGFzaCgnc2hhMjU2JykudXBkYXRlKFNBTFQgKyAnfCcgKyBTdHJpbmcoZW1haWwgfHwgJycpLnRvTG93ZXJDYXNlKCkudHJpbSgpKS5kaWdlc3QoJ2hleCcpLnNsaWNlKDAsIDI0KTsKfQpleHBvcnQgZnVuY3Rpb24gc3ViUGF0aCh0b2tlbikgewogIHJldHVybiAnc3Vicy8nICsgc2FsdEhhc2goKSArICcvJyArIHRva2VuICsgJy5qc29uJzsKfQpleHBvcnQgZnVuY3Rpb24gc3ViUHJlZml4KCkgewogIHJldHVybiAnc3Vicy8nICsgc2FsdEhhc2goKSArICcvJzsKfQpleHBvcnQgYXN5bmMgZnVuY3Rpb24gcmVhZFN1Yih0b2tlbikgewogIHJldHVybiByZWFkSnNvbihzdWJQYXRoKHRva2VuKSk7Cn0KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHdyaXRlU3ViKHN1YikgewogIHJldHVybiB3cml0ZUpzb24oc3ViUGF0aChzdWIudG9rZW4pLCBzdWIpOwp9CmV4cG9ydCBhc3luYyBmdW5jdGlvbiBsaXN0U3VicygpIHsKICBjb25zdCByb3dzID0gYXdhaXQgbGlzdEpzb24oc3ViUHJlZml4KCkpOwogIHJldHVybiByb3dzLm1hcChyID0+IHIuZGF0YSkuZmlsdGVyKEJvb2xlYW4pOwp9Cg=="}
+// Storage: a private Vercel Blob store in production, one local JSON file when LOCAL_STATE_DIR is set (local tests only).
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const HAS_BLOB = !!process.env.BLOB_READ_WRITE_TOKEN;
+const LOCAL = process.env.LOCAL_STATE_DIR || '';
+let sdk = null;
+async function blob() {
+  if (!sdk) sdk = await import('@vercel/blob');
+  return sdk;
+}
+
+function localFile() {
+  return path.join(LOCAL, 'state.json');
+}
+function localRead() {
+  try {
+    return JSON.parse(fs.readFileSync(localFile(), 'utf8'));
+  } catch {
+    return {};
+  }
+}
+function localWrite(map) {
+  fs.mkdirSync(LOCAL, { recursive: true });
+  fs.writeFileSync(localFile(), JSON.stringify(map));
+}
+
+export async function readJson(pathname) {
+  if (!HAS_BLOB) {
+    if (!LOCAL) return null;
+    const map = localRead();
+    return Object.prototype.hasOwnProperty.call(map, pathname) ? map[pathname] : null;
+  }
+  const { get } = await blob();
+  let got = null;
+  try {
+    got = await get(pathname, { access: 'private', useCache: false });
+  } catch {
+    return null;
+  }
+  if (!got || !got.stream) return null;
+  const text = await new Response(got.stream).text();
+  try {
+    return JSON.parse(text);
+  } catch {
+    return null;
+  }
+}
+
+export async function writeJson(pathname, obj) {
+  if (!HAS_BLOB) {
+    if (!LOCAL) throw new Error('no storage configured');
+    const map = localRead();
+    map[pathname] = obj;
+    localWrite(map);
+    return;
+  }
+  const { put } = await blob();
+  await put(pathname, JSON.stringify(obj), {
+    access: 'private',
+    addRandomSuffix: false,
+    allowOverwrite: true,
+    contentType: 'application/json'
+  });
+}
+
+export async function listJson(prefix) {
+  if (!HAS_BLOB) {
+    if (!LOCAL) return [];
+    const map = localRead();
+    return Object.keys(map)
+      .filter(k => k.startsWith(prefix))
+      .map(k => ({ pathname: k, data: map[k] }));
+  }
+  const { list, get } = await blob();
+  const out = [];
+  let cursor;
+  do {
+    const page = await list({ prefix, cursor, limit: 1000 });
+    for (const b of page.blobs) {
+      try {
+        const got = await get(b.pathname, { access: 'private', useCache: false });
+        if (!got || !got.stream) continue;
+        const data = JSON.parse(await new Response(got.stream).text());
+        out.push({ pathname: b.pathname, data });
+      } catch {
+        /* skip unreadable blob */
+      }
+    }
+    cursor = page.cursor;
+  } while (cursor);
+  return out;
+}
+
+// Subscribers live at subs/<saltHash>/<token>.json: the path itself is unguessable, and the store is private.
+const SALT = process.env.SUBS_SALT || 'local-dev-salt';
+function saltHash() {
+  return crypto.createHash('sha256').update('subs|' + SALT).digest('hex').slice(0, 16);
+}
+export function tokenFor(email) {
+  return crypto.createHash('sha256').update(SALT + '|' + String(email || '').toLowerCase().trim()).digest('hex').slice(0, 24);
+}
+export function subPath(token) {
+  return 'subs/' + saltHash() + '/' + token + '.json';
+}
+export function subPrefix() {
+  return 'subs/' + saltHash() + '/';
+}
+export async function readSub(token) {
+  return readJson(subPath(token));
+}
+export async function writeSub(sub) {
+  return writeJson(subPath(sub.token), sub);
+}
+export async function listSubs() {
+  const rows = await listJson(subPrefix());
+  return rows.map(r => r.data).filter(Boolean);
+}

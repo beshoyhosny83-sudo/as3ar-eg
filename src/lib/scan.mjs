@@ -1,1 +1,144 @@
-{"data":"Ly8gUHJpY2Ugc2Nhbm5pbmc6IGRyZWFtMjAwMCBidWxrIFNob3BpZnkgZmVlZCArIGZhc3RlcndoZWVsZXIgYnJhbmQgcGFnZXMuCmltcG9ydCB7IERSRUFNLCBCSUtFUyB9IGZyb20gJy4vY2F0YWxvZy5tanMnOwoKY29uc3QgVUEgPSAnTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEzMS4wLjAuMCBTYWZhcmkvNTM3LjM2JzsKCi8vIGRyZWFtMjAwMCBhbnN3ZXJzIDQwMyB1bmxlc3MgdGhlIHJlcXVlc3QgbG9va3MgbGlrZSBhIGJyb3dzZXIgbmF2aWdhdGlvbiwgc28gc2VuZCB0aGUgZnVsbCBoZWFkZXIgc2V0Lgpjb25zdCBEUkVBTV9IRUFERVJTID0gewogIEFjY2VwdDogJ2FwcGxpY2F0aW9uL2pzb24sIHRleHQvcGxhaW4sICovKicsCiAgJ0FjY2VwdC1MYW5ndWFnZSc6ICdhci1FRyxhcjtxPTAuOSxlbjtxPTAuOCcsCiAgUmVmZXJlcjogJ2h0dHBzOi8vZHJlYW0yMDAwLmNvbS8nLAogICdzZWMtY2gtdWEnOiAnIkNocm9taXVtIjt2PSIxMzEiLCAiTm90X0EgQnJhbmQiO3Y9IjI0IicsCiAgJ3NlYy1jaC11YS1wbGF0Zm9ybSc6ICciV2luZG93cyInLAogICdTZWMtRmV0Y2gtRGVzdCc6ICdlbXB0eScsCiAgJ1NlYy1GZXRjaC1Nb2RlJzogJ2NvcnMnLAogICdTZWMtRmV0Y2gtU2l0ZSc6ICdzYW1lLW9yaWdpbicsCiAgJ1VzZXItQWdlbnQnOiBVQQp9OwoKY29uc3QgRldfSEVBREVSUyA9IHsKICBBY2NlcHQ6ICd0ZXh0L2h0bWwsYXBwbGljYXRpb24veGh0bWwreG1sLGFwcGxpY2F0aW9uL3htbDtxPTAuOSwqLyo7cT0wLjgnLAogICdBY2NlcHQtTGFuZ3VhZ2UnOiAnYXItRUcsYXI7cT0wLjksZW47cT0wLjgnLAogICdVc2VyLUFnZW50JzogVUEKfTsKCmFzeW5jIGZ1bmN0aW9uIGdldEpzb24odXJsLCBoZWFkZXJzLCB0cmllcyA9IDMpIHsKICBsZXQgbGFzdDsKICBmb3IgKGxldCBpID0gMDsgaSA8IHRyaWVzOyBpKyspIHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHIgPSBhd2FpdCBmZXRjaCh1cmwsIHsgaGVhZGVycyB9KTsKICAgICAgaWYgKHIub2spIHJldHVybiBhd2FpdCByLmpzb24oKTsKICAgICAgbGFzdCA9IG5ldyBFcnJvcignSFRUUCAnICsgci5zdGF0dXMgKyAnICcgKyB1cmwpOwogICAgfSBjYXRjaCAoZSkgewogICAgICBsYXN0ID0gZTsKICAgIH0KICAgIGlmIChpIDwgdHJpZXMgLSAxKSBhd2FpdCBuZXcgUHJvbWlzZShzID0+IHNldFRpbWVvdXQocywgODAwKSk7CiAgfQogIHRocm93IGxhc3Q7Cn0KCmFzeW5jIGZ1bmN0aW9uIGdldFRleHQodXJsLCBoZWFkZXJzLCB0cmllcyA9IDIpIHsKICBsZXQgbGFzdDsKICBmb3IgKGxldCBpID0gMDsgaSA8IHRyaWVzOyBpKyspIHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHIgPSBhd2FpdCBmZXRjaCh1cmwsIHsgaGVhZGVycyB9KTsKICAgICAgaWYgKHIub2spIHJldHVybiBhd2FpdCByLnRleHQoKTsKICAgICAgbGFzdCA9IG5ldyBFcnJvcignSFRUUCAnICsgci5zdGF0dXMgKyAnICcgKyB1cmwpOwogICAgfSBjYXRjaCAoZSkgewogICAgICBsYXN0ID0gZTsKICAgIH0KICAgIGlmIChpIDwgdHJpZXMgLSAxKSBhd2FpdCBuZXcgUHJvbWlzZShzID0+IHNldFRpbWVvdXQocywgODAwKSk7CiAgfQogIHRocm93IGxhc3Q7Cn0KCi8vIFJldHVybnMgeyBpdGVtSWQ6IHByaWNlIH0gZm9yIGV2ZXJ5IGNhdGFsb2d1ZSBpdGVtIHN0aWxsIGZvdW5kIGluIHRoZSBzdG9yZS4KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHNjYW5EcmVhbShtYXhQYWdlcyA9IDMwKSB7CiAgY29uc3Qgd2FudGVkID0gbmV3IFNldChEUkVBTS5tYXAoZCA9PiBkLmlkKSk7CiAgY29uc3QgcHJpY2VzID0ge307CiAgbGV0IHBhZ2VzUmVhZCA9IDA7CiAgZm9yIChsZXQgbiA9IDE7IG4gPD0gbWF4UGFnZXM7IG4gKz0gMykgewogICAgY29uc3QgYmF0Y2ggPSBhd2FpdCBQcm9taXNlLmFsbCgKICAgICAgWzAsIDEsIDJdLm1hcChhc3luYyBrID0+IHsKICAgICAgICB0cnkgewogICAgICAgICAgcmV0dXJuIGF3YWl0IGdldEpzb24oYGh0dHBzOi8vZHJlYW0yMDAwLmNvbS9wcm9kdWN0cy5qc29uP2xpbWl0PTI1MCZwYWdlPSR7biArIGt9YCwgRFJFQU1fSEVBREVSUyk7CiAgICAgICAgfSBjYXRjaCB7CiAgICAgICAgICByZXR1cm4geyBwcm9kdWN0czogW10gfTsKICAgICAgICB9CiAgICAgIH0pCiAgICApOwogICAgbGV0IGFueSA9IGZhbHNlOwogICAgZm9yIChjb25zdCBwYWdlIG9mIGJhdGNoKSB7CiAgICAgIGlmICghcGFnZSB8fCAhQXJyYXkuaXNBcnJheShwYWdlLnByb2R1Y3RzKSB8fCAhcGFnZS5wcm9kdWN0cy5sZW5ndGgpIGNvbnRpbnVlOwogICAgICBhbnkgPSB0cnVlOwogICAgICBwYWdlc1JlYWQrKzsKICAgICAgZm9yIChjb25zdCBwIG9mIHBhZ2UucHJvZHVjdHMpIHsKICAgICAgICBjb25zdCBwaWQgPSBTdHJpbmcocC5pZCk7CiAgICAgICAgaWYgKCF3YW50ZWQuaGFzKHBpZCkpIGNvbnRpbnVlOwogICAgICAgIGNvbnN0IHZzID0gcC52YXJpYW50cyB8fCBbXTsKICAgICAgICAvLyBUaGUgc2l0ZSdzIHB1Ymxpc2hlZCBwcmljZSBpcyB0aGUgZmlyc3QgdmFyaWFudCdzIHByaWNlLCBzbyBrZWVwIGNvbXBhcmluZyB0aGF0IG9uZToKICAgICAgICAvLyB0YWtpbmcgdGhlIGNoZWFwZXN0IHZhcmlhbnQgd291bGQgc2hvdyBhICJkcm9wIiB3aGVuZXZlciBhIGNoZWFwZXIgY29uZmlnIGV4aXN0cy4KICAgICAgICBjb25zdCBmaXJzdCA9IHZzLmxlbmd0aCA/IE51bWJlcih2c1swXS5wcmljZSkgOiAwOwogICAgICAgIGNvbnN0IHZhbHMgPSB2cy5tYXAodiA9PiBOdW1iZXIodi5wcmljZSkpLmZpbHRlcih4ID0+IHggPiAwKTsKICAgICAgICBpZiAoZmlyc3QgPiAwKSBwcmljZXNbcGlkXSA9IGZpcnN0OwogICAgICAgIGVsc2UgaWYgKHZhbHMubGVuZ3RoKSBwcmljZXNbcGlkXSA9IE1hdGgubWluKC4uLnZhbHMpOwogICAgICB9CiAgICB9CiAgICBpZiAoIWFueSkgYnJlYWs7CiAgfQogIHJldHVybiB7IHByaWNlcywgcGFnZXNSZWFkIH07Cn0KCmZ1bmN0aW9uIGh0bWxUb1RleHQoaHRtbCkgewogIHJldHVybiBodG1sCiAgICAucmVwbGFjZSgvPHNjcmlwdFtcc1xTXSo/PFwvc2NyaXB0Pi9naSwgJyAnKQogICAgLnJlcGxhY2UoLzxzdHlsZVtcc1xTXSo/PFwvc3R5bGU+L2dpLCAnICcpCiAgICAucmVwbGFjZSgvPFtePl0rPi9nLCAnICcpCiAgICAucmVwbGFjZSgvJm5ic3A7L2csICcgJykKICAgIC5yZXBsYWNlKC8mYW1wOy9nLCAnJicpCiAgICAucmVwbGFjZSgvJiNcZCs7L2csICcgJykKICAgIC5yZXBsYWNlKC9ccysvZywgJyAnKTsKfQoKLy8gUmV0dXJucyB7IGl0ZW1JZDogcHJpY2UgfSBmb3IgYmlrZXMgZm91bmQgb24gdGhlIGJyYW5kIHBhZ2VzLgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gc2NhbkJpa2VzKCkgewogIGNvbnN0IHBhZ2VzID0gWy4uLm5ldyBTZXQoQklLRVMubWFwKGIgPT4gYi5wYWdlKSldOwogIGNvbnN0IHByaWNlcyA9IHt9OwogIGZvciAoY29uc3QgdXJsIG9mIHBhZ2VzKSB7CiAgICBsZXQgaHRtbDsKICAgIHRyeSB7CiAgICAgIGh0bWwgPSBhd2FpdCBnZXRUZXh0KHVybCwgRldfSEVBREVSUyk7CiAgICB9IGNhdGNoIHsKICAgICAgY29udGludWU7CiAgICB9CiAgICBjb25zdCB0ZXh0ID0gaHRtbFRvVGV4dChodG1sKTsKICAgIGNvbnN0IGZvdW5kID0gbmV3IE1hcCgpOwogICAgY29uc3QgcmUgPSAvKFtBLVphLXpdW0EtWmEtejAtOSAuKy8tXXsxLDQ0fT8pXHMqRUdQXHMqKFswLTldWzAtOSxdezIsMTJ9KS9nOwogICAgbGV0IG07CiAgICB3aGlsZSAoKG0gPSByZS5leGVjKHRleHQpKSkgewogICAgICBjb25zdCBuYW1lID0gbVsxXS50cmltKCkucmVwbGFjZSgvXHMrL2csICcgJyk7CiAgICAgIGNvbnN0IHByaWNlID0gTnVtYmVyKG1bMl0ucmVwbGFjZSgvLC9nLCAnJykpOwogICAgICBpZiAocHJpY2UgPiA1MDAgJiYgIWZvdW5kLmhhcyhuYW1lKSkgZm91bmQuc2V0KG5hbWUsIHByaWNlKTsKICAgIH0KICAgIGNvbnN0IGtleXMgPSBbLi4uZm91bmQua2V5cygpXTsKICAgIGZvciAoY29uc3QgYiBvZiBCSUtFUykgewogICAgICBpZiAoYi5wYWdlICE9PSB1cmwpIGNvbnRpbnVlOwogICAgICBjb25zdCB3YW50ID0gYi5uYW1lLnRvTG93ZXJDYXNlKCk7CiAgICAgIGxldCBwcmljZSA9IGZvdW5kLmdldChiLm5hbWUpOwogICAgICBpZiAoIXByaWNlKSB7CiAgICAgICAgLy8gcGFnZSB0ZXh0IG9mdGVuIGdsdWVzIHRoZSBwcmV2aW91cyBtb2RlbCBvbnRvIHRoZSBuYW1lOyBhY2NlcHQgYSBrZXkgdGhhdCBlbmRzIHdpdGggaXQKICAgICAgICBjb25zdCBoaXQgPSBrZXlzCiAgICAgICAgICAuZmlsdGVyKGsgPT4gay50b0xvd2VyQ2FzZSgpID09PSB3YW50IHx8IGsudG9Mb3dlckNhc2UoKS5lbmRzV2l0aCgnICcgKyB3YW50KSB8fCBrLnRvTG93ZXJDYXNlKCkuZW5kc1dpdGgod2FudCkpCiAgICAgICAgICAuc29ydCgoYSwgYykgPT4gYS5sZW5ndGggLSBjLmxlbmd0aClbMF07CiAgICAgICAgaWYgKGhpdCkgcHJpY2UgPSBmb3VuZC5nZXQoaGl0KTsKICAgICAgfQogICAgICBpZiAocHJpY2UpIHByaWNlc1tiLmlkXSA9IHByaWNlOwogICAgfQogIH0KICByZXR1cm4gcHJpY2VzOwp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gc2NhbkFsbCgpIHsKICBjb25zdCBbZHJlYW0sIGJpa2VzXSA9IGF3YWl0IFByb21pc2UuYWxsKFtzY2FuRHJlYW0oKSwgc2NhbkJpa2VzKCkuY2F0Y2goKCkgPT4gKHt9KSldKTsKICByZXR1cm4geyBkcmVhbTogZHJlYW0ucHJpY2VzLCBwYWdlc1JlYWQ6IGRyZWFtLnBhZ2VzUmVhZCwgYmlrZXMgfTsKfQo="}
+// Price scanning: dream2000 bulk Shopify feed + fasterwheeler brand pages.
+import { DREAM, BIKES } from './catalog.mjs';
+
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+
+// dream2000 answers 403 unless the request looks like a browser navigation, so send the full header set.
+const DREAM_HEADERS = {
+  Accept: 'application/json, text/plain, */*',
+  'Accept-Language': 'ar-EG,ar;q=0.9,en;q=0.8',
+  Referer: 'https://dream2000.com/',
+  'sec-ch-ua': '"Chromium";v="131", "Not_A Brand";v="24"',
+  'sec-ch-ua-platform': '"Windows"',
+  'Sec-Fetch-Dest': 'empty',
+  'Sec-Fetch-Mode': 'cors',
+  'Sec-Fetch-Site': 'same-origin',
+  'User-Agent': UA
+};
+
+const FW_HEADERS = {
+  Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+  'Accept-Language': 'ar-EG,ar;q=0.9,en;q=0.8',
+  'User-Agent': UA
+};
+
+async function getJson(url, headers, tries = 3) {
+  let last;
+  for (let i = 0; i < tries; i++) {
+    try {
+      const r = await fetch(url, { headers });
+      if (r.ok) return await r.json();
+      last = new Error('HTTP ' + r.status + ' ' + url);
+    } catch (e) {
+      last = e;
+    }
+    if (i < tries - 1) await new Promise(s => setTimeout(s, 800));
+  }
+  throw last;
+}
+
+async function getText(url, headers, tries = 2) {
+  let last;
+  for (let i = 0; i < tries; i++) {
+    try {
+      const r = await fetch(url, { headers });
+      if (r.ok) return await r.text();
+      last = new Error('HTTP ' + r.status + ' ' + url);
+    } catch (e) {
+      last = e;
+    }
+    if (i < tries - 1) await new Promise(s => setTimeout(s, 800));
+  }
+  throw last;
+}
+
+// Returns { itemId: price } for every catalogue item still found in the store.
+export async function scanDream(maxPages = 30) {
+  const wanted = new Set(DREAM.map(d => d.id));
+  const prices = {};
+  let pagesRead = 0;
+  for (let n = 1; n <= maxPages; n += 3) {
+    const batch = await Promise.all(
+      [0, 1, 2].map(async k => {
+        try {
+          return await getJson(`https://dream2000.com/products.json?limit=250&page=${n + k}`, DREAM_HEADERS);
+        } catch {
+          return { products: [] };
+        }
+      })
+    );
+    let any = false;
+    for (const page of batch) {
+      if (!page || !Array.isArray(page.products) || !page.products.length) continue;
+      any = true;
+      pagesRead++;
+      for (const p of page.products) {
+        const pid = String(p.id);
+        if (!wanted.has(pid)) continue;
+        const vs = p.variants || [];
+        // The site's published price is the first variant's price, so keep comparing that one:
+        // taking the cheapest variant would show a "drop" whenever a cheaper config exists.
+        const first = vs.length ? Number(vs[0].price) : 0;
+        const vals = vs.map(v => Number(v.price)).filter(x => x > 0);
+        if (first > 0) prices[pid] = first;
+        else if (vals.length) prices[pid] = Math.min(...vals);
+      }
+    }
+    if (!any) break;
+  }
+  return { prices, pagesRead };
+}
+
+function htmlToText(html) {
+  return html
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&#\d+;/g, ' ')
+    .replace(/\s+/g, ' ');
+}
+
+// Returns { itemId: price } for bikes found on the brand pages.
+export async function scanBikes() {
+  const pages = [...new Set(BIKES.map(b => b.page))];
+  const prices = {};
+  for (const url of pages) {
+    let html;
+    try {
+      html = await getText(url, FW_HEADERS);
+    } catch {
+      continue;
+    }
+    const text = htmlToText(html);
+    const found = new Map();
+    const re = /([A-Za-z][A-Za-z0-9 .+/-]{1,44}?)\s*EGP\s*([0-9][0-9,]{2,12})/g;
+    let m;
+    while ((m = re.exec(text))) {
+      const name = m[1].trim().replace(/\s+/g, ' ');
+      const price = Number(m[2].replace(/,/g, ''));
+      if (price > 500 && !found.has(name)) found.set(name, price);
+    }
+    const keys = [...found.keys()];
+    for (const b of BIKES) {
+      if (b.page !== url) continue;
+      const want = b.name.toLowerCase();
+      let price = found.get(b.name);
+      if (!price) {
+        // page text often glues the previous model onto the name; accept a key that ends with it
+        const hit = keys
+          .filter(k => k.toLowerCase() === want || k.toLowerCase().endsWith(' ' + want) || k.toLowerCase().endsWith(want))
+          .sort((a, c) => a.length - c.length)[0];
+        if (hit) price = found.get(hit);
+      }
+      if (price) prices[b.id] = price;
+    }
+  }
+  return prices;
+}
+
+export async function scanAll() {
+  const [dream, bikes] = await Promise.all([scanDream(), scanBikes().catch(() => ({}))]);
+  return { dream: dream.prices, pagesRead: dream.pagesRead, bikes };
+}

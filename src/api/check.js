@@ -1,1 +1,113 @@
-{"data":"Ly8gRGFpbHkgcHJpY2UgY2hlY2sgKFZlcmNlbCBjcm9uKS4gQWxzbyBydW5uYWJsZSBieSBoYW5kIHdpdGggdGhlIENST05fU0VDUkVUIGJlYXJlci4KaW1wb3J0IHsgc2NhbkFsbCB9IGZyb20gJy4uL2xpYi9zY2FuLm1qcyc7CmltcG9ydCB7IHJlYWRKc29uLCB3cml0ZUpzb24sIGxpc3RTdWJzLCB3cml0ZVN1YiB9IGZyb20gJy4uL2xpYi9zdG9yZS5tanMnOwppbXBvcnQgeyBzZW5kTWFpbCwgZHJvcEVtYWlsLCBtYWlsRW5hYmxlZCB9IGZyb20gJy4uL2xpYi9tYWlsLm1qcyc7CmltcG9ydCB7IERSRUFNLCBCSUtFUyB9IGZyb20gJy4uL2xpYi9jYXRhbG9nLm1qcyc7Cgpjb25zdCBUWiA9ICdBZnJpY2EvQ2Fpcm8nOwpjb25zdCBhckRhdGUgPSAoZCA9IG5ldyBEYXRlKCkpID0+CiAgbmV3IEludGwuRGF0ZVRpbWVGb3JtYXQoJ2FyLUVHLXUtbnUtbGF0bicsIHsgdGltZVpvbmU6IFRaLCB3ZWVrZGF5OiAnbG9uZycsIGRheTogJ251bWVyaWMnLCBtb250aDogJ2xvbmcnLCB5ZWFyOiAnbnVtZXJpYycgfSkKICAgIC5mb3JtYXQoZCkKICAgIC5yZXBsYWNlKC/YjC9nLCAnJykKICAgIC5yZXBsYWNlKC9ccysvZywgJyAnKQogICAgLnRyaW0oKTsKCmNvbnN0IElURU0gPSBuZXcgTWFwKCk7CkRSRUFNLmZvckVhY2goZCA9PiBJVEVNLnNldChkLmlkLCB7IG5hbWU6IGQubmFtZSwgdXJsOiAnaHR0cHM6Ly9kcmVhbTIwMDAuY29tL3Byb2R1Y3RzLycgKyBkLmggfSkpOwpCSUtFUy5mb3JFYWNoKGIgPT4gSVRFTS5zZXQoYi5pZCwgeyBuYW1lOiBiLm5hbWUsIHVybDogYi5wYWdlIH0pKTsKCmV4cG9ydCBkZWZhdWx0IGFzeW5jIGZ1bmN0aW9uIGhhbmRsZXIocmVxLCByZXMpIHsKICBjb25zdCBzZWNyZXQgPSBwcm9jZXNzLmVudi5DUk9OX1NFQ1JFVDsKICBpZiAoc2VjcmV0ICYmIHJlcS5oZWFkZXJzLmF1dGhvcml6YXRpb24gIT09ICdCZWFyZXIgJyArIHNlY3JldCkgewogICAgcmV0dXJuIHJlcy5zdGF0dXMoNDAxKS5qc29uKHsgZXJyb3I6ICd1bmF1dGhvcml6ZWQnIH0pOwogIH0KICBjb25zdCBzdGFydGVkID0gRGF0ZS5ub3coKTsKICBsZXQgc2NhbjsKICB0cnkgewogICAgc2NhbiA9IGF3YWl0IHNjYW5BbGwoKTsKICB9IGNhdGNoIChlKSB7CiAgICByZXR1cm4gcmVzLnN0YXR1cyg1MDIpLmpzb24oeyBlcnJvcjogJ3NjYW4gZmFpbGVkJywgZGV0YWlsOiBTdHJpbmcoZSkgfSk7CiAgfQogIGNvbnN0IGRyZWFtQ291bnQgPSBPYmplY3Qua2V5cyhzY2FuLmRyZWFtKS5sZW5ndGg7CiAgaWYgKGRyZWFtQ291bnQgPCAxNDApIHsKICAgIC8vIE5ldmVyIG92ZXJ3cml0ZSB5ZXN0ZXJkYXkncyBwcmljZXMgd2l0aCBhIGhhbGYtZmluaXNoZWQgc2NhbjogdGhhdCB3b3VsZCBmYWtlIGEgcHJpY2UgcmlzZS4KICAgIHJldHVybiByZXMuc3RhdHVzKDUwMikuanNvbih7IGVycm9yOiAnZHJlYW0yMDAwIHNjYW4gaW5jb21wbGV0ZScsIGRyZWFtQ291bnQsIHBhZ2VzUmVhZDogc2Nhbi5wYWdlc1JlYWQgfSk7CiAgfQogIGNvbnN0IG5vdyA9IHsgLi4uc2Nhbi5kcmVhbSwgLi4uc2Nhbi5iaWtlcyB9OwogIGNvbnN0IHByZXYgPSAoYXdhaXQgcmVhZEpzb24oJ3ByaWNlcy9zdGF0ZS5qc29uJykpIHx8IHt9OwogIGNvbnN0IHByZXZQcmljZXMgPSBwcmV2LnByaWNlcyB8fCB7fTsKICBjb25zdCBmaXJzdFJ1biA9ICFPYmplY3Qua2V5cyhwcmV2UHJpY2VzKS5sZW5ndGg7CiAgY29uc3QgZHJvcHMgPSB7IC4uLihwcmV2LmRyb3BzIHx8IHt9KSB9OwogIGNvbnN0IHByaWNlcyA9IHt9OwogIGZvciAoY29uc3QgW2lkLCBwXSBvZiBPYmplY3QuZW50cmllcyhub3cpKSB7CiAgICBwcmljZXNbaWRdID0gcDsKICAgIGNvbnN0IG9sZCA9IHByZXZQcmljZXNbaWRdOwogICAgY29uc3QgZCA9IGRyb3BzW2lkXTsKICAgIGlmICghKG9sZCA+IDApKSBjb250aW51ZTsKICAgIGlmIChwIDwgb2xkKSB7CiAgICAgIGRyb3BzW2lkXSA9IHsgcmVmOiBkICYmIGQucmVmID4gb2xkID8gZC5yZWYgOiBvbGQsIHAgfTsKICAgIH0gZWxzZSBpZiAocCA9PT0gb2xkKSB7CiAgICAgIGlmIChkKSBkLnAgPSBwOwogICAgfSBlbHNlIGlmIChkKSB7CiAgICAgIGlmIChwID49IGQucmVmKSBkZWxldGUgZHJvcHNbaWRdOwogICAgICBlbHNlIGQucCA9IHA7CiAgICB9CiAgfQogIGNvbnN0IHN0YXRlID0gewogICAgYXNfb2Y6IGFyRGF0ZSgpLAogICAgY2hlY2tlZF9hdDogbmV3IERhdGUoKS50b0lTT1N0cmluZygpLAogICAgcHJpY2VzLAogICAgZHJvcHMsCiAgICB3YXRjaGVkOiBPYmplY3Qua2V5cyhwcmljZXMpLmxlbmd0aAogIH07CiAgYXdhaXQgd3JpdGVKc29uKCdwcmljZXMvc3RhdGUuanNvbicsIHN0YXRlKTsKCiAgbGV0IG1haWxlZCA9IDA7CiAgY29uc3QgZmFpbHVyZXMgPSBbXTsKICBpZiAoIWZpcnN0UnVuICYmIG1haWxFbmFibGVkKCkpIHsKICAgIGxldCBzdWJzID0gW107CiAgICB0cnkgewogICAgICBzdWJzID0gYXdhaXQgbGlzdFN1YnMoKTsKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgZmFpbHVyZXMucHVzaCgnbGlzdFN1YnM6ICcgKyBlLm1lc3NhZ2UpOwogICAgfQogICAgZm9yIChjb25zdCBzdWIgb2Ygc3VicykgewogICAgICBpZiAoIXN1YiB8fCAhc3ViLmNvbmZpcm1lZCB8fCAhQXJyYXkuaXNBcnJheShzdWIuaWRzKSkgY29udGludWU7CiAgICAgIGNvbnN0IGhpdHMgPSBbXTsKICAgICAgZm9yIChjb25zdCBpZCBvZiBzdWIuaWRzKSB7CiAgICAgICAgY29uc3QgcCA9IHByaWNlc1tpZF07CiAgICAgICAgY29uc3Qgc2VlbiA9IHN1Yi5zZWVuICYmIHN1Yi5zZWVuW2lkXTsKICAgICAgICBpZiAocCA+IDAgJiYgc2VlbiA+IDAgJiYgcCA8IHNlZW4pIHsKICAgICAgICAgIGNvbnN0IG1ldGEgPSBJVEVNLmdldChpZCkgfHwgeyBuYW1lOiBpZCwgdXJsOiAnJyB9OwogICAgICAgICAgaGl0cy5wdXNoKHsgaWQsIG5hbWU6IG1ldGEubmFtZSwgdXJsOiBtZXRhLnVybCwgZnJvbTogc2VlbiwgdG86IHAgfSk7CiAgICAgICAgfQogICAgICB9CiAgICAgIGlmICghaGl0cy5sZW5ndGgpIGNvbnRpbnVlOwogICAgICB0cnkgewogICAgICAgIGF3YWl0IHNlbmRNYWlsKHsgdG86IHN1Yi5lbWFpbCwgLi4uZHJvcEVtYWlsKHsgaXRlbXM6IGhpdHMsIHRva2VuOiBzdWIudG9rZW4gfSkgfSk7CiAgICAgICAgc3ViLnNlZW4gPSB7IC4uLihzdWIuc2VlbiB8fCB7fSkgfTsKICAgICAgICBoaXRzLmZvckVhY2goaCA9PiB7CiAgICAgICAgICBzdWIuc2VlbltoLmlkXSA9IGgudG87CiAgICAgICAgfSk7CiAgICAgICAgc3ViLmxhc3Rfc2VudCA9IG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKTsKICAgICAgICBhd2FpdCB3cml0ZVN1YihzdWIpOwogICAgICAgIG1haWxlZCsrOwogICAgICB9IGNhdGNoIChlKSB7CiAgICAgICAgZmFpbHVyZXMucHVzaCgnbWFpbCAnICsgc3ViLnRva2VuICsgJzogJyArIGUubWVzc2FnZSk7CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuIHJlcy5zdGF0dXMoMjAwKS5qc29uKHsKICAgIG9rOiB0cnVlLAogICAgZmlyc3RfcnVuOiBmaXJzdFJ1biwKICAgIGFzX29mOiBzdGF0ZS5hc19vZiwKICAgIHdhdGNoZWQ6IHN0YXRlLndhdGNoZWQsCiAgICBkcmVhbTogZHJlYW1Db3VudCwKICAgIGJpa2VzOiBPYmplY3Qua2V5cyhzY2FuLmJpa2VzKS5sZW5ndGgsCiAgICBwYWdlczogc2Nhbi5wYWdlc1JlYWQsCiAgICBkcm9wczogT2JqZWN0LmtleXMoZHJvcHMpLmxlbmd0aCwKICAgIG1haWxlZCwKICAgIGZhaWx1cmVzLAogICAgbXM6IERhdGUubm93KCkgLSBzdGFydGVkCiAgfSk7Cn0K"}
+// Daily price check (Vercel cron). Also runnable by hand with the CRON_SECRET bearer.
+import { scanAll } from '../lib/scan.mjs';
+import { readJson, writeJson, listSubs, writeSub } from '../lib/store.mjs';
+import { sendMail, dropEmail, mailEnabled } from '../lib/mail.mjs';
+import { DREAM, BIKES } from '../lib/catalog.mjs';
+
+const TZ = 'Africa/Cairo';
+const arDate = (d = new Date()) =>
+  new Intl.DateTimeFormat('ar-EG-u-nu-latn', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
+    .format(d)
+    .replace(/،/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+const ITEM = new Map();
+DREAM.forEach(d => ITEM.set(d.id, { name: d.name, url: 'https://dream2000.com/products/' + d.h }));
+BIKES.forEach(b => ITEM.set(b.id, { name: b.name, url: b.page }));
+
+export default async function handler(req, res) {
+  const secret = process.env.CRON_SECRET;
+  if (secret && req.headers.authorization !== 'Bearer ' + secret) {
+    return res.status(401).json({ error: 'unauthorized' });
+  }
+  const started = Date.now();
+  let scan;
+  try {
+    scan = await scanAll();
+  } catch (e) {
+    return res.status(502).json({ error: 'scan failed', detail: String(e) });
+  }
+  const dreamCount = Object.keys(scan.dream).length;
+  if (dreamCount < 140) {
+    // Never overwrite yesterday's prices with a half-finished scan: that would fake a price rise.
+    return res.status(502).json({ error: 'dream2000 scan incomplete', dreamCount, pagesRead: scan.pagesRead });
+  }
+  const now = { ...scan.dream, ...scan.bikes };
+  const prev = (await readJson('prices/state.json')) || {};
+  const prevPrices = prev.prices || {};
+  const firstRun = !Object.keys(prevPrices).length;
+  const drops = { ...(prev.drops || {}) };
+  const prices = {};
+  for (const [id, p] of Object.entries(now)) {
+    prices[id] = p;
+    const old = prevPrices[id];
+    const d = drops[id];
+    if (!(old > 0)) continue;
+    if (p < old) {
+      drops[id] = { ref: d && d.ref > old ? d.ref : old, p };
+    } else if (p === old) {
+      if (d) d.p = p;
+    } else if (d) {
+      if (p >= d.ref) delete drops[id];
+      else d.p = p;
+    }
+  }
+  const state = {
+    as_of: arDate(),
+    checked_at: new Date().toISOString(),
+    prices,
+    drops,
+    watched: Object.keys(prices).length
+  };
+  await writeJson('prices/state.json', state);
+
+  let mailed = 0;
+  const failures = [];
+  if (!firstRun && mailEnabled()) {
+    let subs = [];
+    try {
+      subs = await listSubs();
+    } catch (e) {
+      failures.push('listSubs: ' + e.message);
+    }
+    for (const sub of subs) {
+      if (!sub || !sub.confirmed || !Array.isArray(sub.ids)) continue;
+      const hits = [];
+      for (const id of sub.ids) {
+        const p = prices[id];
+        const seen = sub.seen && sub.seen[id];
+        if (p > 0 && seen > 0 && p < seen) {
+          const meta = ITEM.get(id) || { name: id, url: '' };
+          hits.push({ id, name: meta.name, url: meta.url, from: seen, to: p });
+        }
+      }
+      if (!hits.length) continue;
+      try {
+        await sendMail({ to: sub.email, ...dropEmail({ items: hits, token: sub.token }) });
+        sub.seen = { ...(sub.seen || {}) };
+        hits.forEach(h => {
+          sub.seen[h.id] = h.to;
+        });
+        sub.last_sent = new Date().toISOString();
+        await writeSub(sub);
+        mailed++;
+      } catch (e) {
+        failures.push('mail ' + sub.token + ': ' + e.message);
+      }
+    }
+  }
+  return res.status(200).json({
+    ok: true,
+    first_run: firstRun,
+    as_of: state.as_of,
+    watched: state.watched,
+    dream: dreamCount,
+    bikes: Object.keys(scan.bikes).length,
+    pages: scan.pagesRead,
+    drops: Object.keys(drops).length,
+    mailed,
+    failures,
+    ms: Date.now() - started
+  });
+}

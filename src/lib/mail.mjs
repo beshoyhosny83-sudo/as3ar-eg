@@ -1,1 +1,118 @@
-{"data":"Ly8gQnJldm8gdHJhbnNhY3Rpb25hbCBlbWFpbCAoZnJlZSBwbGFuLCB2ZXJpZmllZCBzZW5kZXIsIG5vIGRvbWFpbiBuZWVkZWQpLgpjb25zdCBFTkRQT0lOVCA9ICdodHRwczovL2FwaS5icmV2by5jb20vdjMvc210cC9lbWFpbCc7CgpleHBvcnQgZnVuY3Rpb24gbWFpbEVuYWJsZWQoKSB7CiAgcmV0dXJuICEhcHJvY2Vzcy5lbnYuQlJFVk9fQVBJX0tFWTsKfQoKY29uc3QgU0lURSA9IHByb2Nlc3MuZW52LlNJVEVfVVJMIHx8ICdodHRwczovL2FzM2FyLWVnLTlmM3E3LnZlcmNlbC5hcHAnOwpjb25zdCBTRU5ERVIgPSBwcm9jZXNzLmVudi5CUkVWT19TRU5ERVIgfHwgJ2Jlc2hveWhvc255ODNAZ21haWwuY29tJzsKY29uc3QgU0VOREVSX05BTUUgPSBwcm9jZXNzLmVudi5CUkVWT19TRU5ERVJfTkFNRSB8fCAn2KPYs9i52KfYsSDYp9mE2KPYrNmH2LLYqSc7CmNvbnN0IFJFUExZX1RPID0gcHJvY2Vzcy5lbnYuQlJFVk9fUkVQTFlfVE8gfHwgJ2Jlc2hveWhvc255ODNAZ21haWwuY29tJzsKCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzZW5kTWFpbCh7IHRvLCBzdWJqZWN0LCBodG1sLCB0ZXh0IH0pIHsKICBpZiAoIW1haWxFbmFibGVkKCkpIHRocm93IG5ldyBFcnJvcignQlJFVk9fQVBJX0tFWSBpcyBub3Qgc2V0Jyk7CiAgY29uc3QgYm9keSA9IHsKICAgIHNlbmRlcjogeyBuYW1lOiBTRU5ERVJfTkFNRSwgZW1haWw6IFNFTkRFUiB9LAogICAgcmVwbHlUbzogeyBuYW1lOiBTRU5ERVJfTkFNRSwgZW1haWw6IFJFUExZX1RPIH0sCiAgICB0bzogW3sgZW1haWw6IHRvIH1dLAogICAgc3ViamVjdCwKICAgIGh0bWxDb250ZW50OiBodG1sLAogICAgdGV4dENvbnRlbnQ6IHRleHQKICB9OwogIGNvbnN0IHIgPSBhd2FpdCBmZXRjaChFTkRQT0lOVCwgewogICAgbWV0aG9kOiAnUE9TVCcsCiAgICBoZWFkZXJzOiB7CiAgICAgICdhcGkta2V5JzogcHJvY2Vzcy5lbnYuQlJFVk9fQVBJX0tFWSwKICAgICAgJ2NvbnRlbnQtdHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJywKICAgICAgYWNjZXB0OiAnYXBwbGljYXRpb24vanNvbicKICAgIH0sCiAgICBib2R5OiBKU09OLnN0cmluZ2lmeShib2R5KQogIH0pOwogIGlmICghci5vaykgewogICAgY29uc3QgdCA9IGF3YWl0IHIudGV4dCgpOwogICAgdGhyb3cgbmV3IEVycm9yKCdicmV2byAnICsgci5zdGF0dXMgKyAnOiAnICsgdC5zbGljZSgwLCA0MDApKTsKICB9CiAgcmV0dXJuIHRydWU7Cn0KCmNvbnN0IGZtdCA9IG4gPT4gTnVtYmVyKG4pLnRvTG9jYWxlU3RyaW5nKCdlbi1VUycpOwoKZnVuY3Rpb24gc2hlbGwoaW5uZXIpIHsKICByZXR1cm4gYDwhZG9jdHlwZSBodG1sPjxodG1sIGxhbmc9ImFyIiBkaXI9InJ0bCI+PGhlYWQ+PG1ldGEgY2hhcnNldD0idXRmLTgiPgo8bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLGluaXRpYWwtc2NhbGU9MSI+PC9oZWFkPgo8Ym9keSBzdHlsZT0ibWFyZ2luOjA7cGFkZGluZzowO2JhY2tncm91bmQ6I2Y1ZjdmYTtmb250LWZhbWlseTpUYWhvbWEsQXJpYWwsc2Fucy1zZXJpZjtjb2xvcjojMGYxNzJhIj4KPGRpdiBzdHlsZT0ibWF4LXdpZHRoOjU2MHB4O21hcmdpbjowIGF1dG87cGFkZGluZzoyNHB4IDE2cHgiPgo8ZGl2IHN0eWxlPSJiYWNrZ3JvdW5kOiNmZmY7Ym9yZGVyOjFweCBzb2xpZCAjZTJlOGYwO2JvcmRlci1yYWRpdXM6MTZweDtwYWRkaW5nOjIycHgiPgo8ZGl2IHN0eWxlPSJmb250LXdlaWdodDo4MDA7Zm9udC1zaXplOjE4cHg7bWFyZ2luLWJvdHRvbToxNHB4Ij7Yo9iz2LnYp9ixINin2YTYo9is2YfYstipPC9kaXY+CiR7aW5uZXJ9CjwvZGl2Pgo8ZGl2IHN0eWxlPSJ0ZXh0LWFsaWduOmNlbnRlcjtmb250LXNpemU6MTFweDtjb2xvcjojOTRhM2I4O21hcmdpbi10b3A6MTRweCI+Ctin2YTZhdmI2YLYuSDZhdmGINiq2LXZhdmK2YUg2KjZiti02YjZiiDYrdiz2YbZiiDCtyA8YSBocmVmPSIke1NJVEV9IiBzdHlsZT0iY29sb3I6IzY0NzQ4YiI+YXMzYXItZWctOWYzcTcudmVyY2VsLmFwcDwvYT4KPC9kaXY+CjwvZGl2PjwvYm9keT48L2h0bWw+YDsKfQoKZXhwb3J0IGZ1bmN0aW9uIGNvbmZpcm1FbWFpbCh7IHRva2VuIH0pIHsKICBjb25zdCBsaW5rID0gYCR7U0lURX0vYXBpL2NvbmZpcm0/dD0ke3Rva2VufWA7CiAgY29uc3QgaHRtbCA9IHNoZWxsKGAKPHAgc3R5bGU9ImZvbnQtc2l6ZToxNHB4O2xpbmUtaGVpZ2h0OjEuODttYXJnaW46MCAwIDE0cHgiPtiz2KzZkdmE2Kog2KXZitmF2YrZhNmDINi52LTYp9mGINmG2KjZhNi62YMg2YTZhdinINiz2LnYsSDYrNmH2KfYsiDZhdmGINin2YTZhdmB2LbZhNipINmK2YbYstmELiDYr9mI2LMg2LnZhNmJINin2YTYstix2KfYsSDYr9mHINi52LTYp9mGINmG2KPZg9ivINin2YTYpdmK2YXZitmEINmI2YbYqNiv2KMuPC9wPgo8cCBzdHlsZT0idGV4dC1hbGlnbjpjZW50ZXI7bWFyZ2luOjE4cHggMCI+PGEgaHJlZj0iJHtsaW5rfSIgc3R5bGU9ImRpc3BsYXk6aW5saW5lLWJsb2NrO2JhY2tncm91bmQ6IzBmMTcyYTtjb2xvcjojZmZmO3RleHQtZGVjb3JhdGlvbjpub25lO2ZvbnQtd2VpZ2h0OjcwMDtwYWRkaW5nOjEycHggMjJweDtib3JkZXItcmFkaXVzOjExcHgiPtij2YPZkdivINin2YTYpdmK2YXZitmEPC9hPjwvcD4KPHAgc3R5bGU9ImZvbnQtc2l6ZToxMnB4O2NvbG9yOiM2NDc0OGI7bGluZS1oZWlnaHQ6MS44O21hcmdpbjowIj7ZhNmIINmF2LQg2KfZhtiqINin2YTZhNmKINiz2KzZkdmE2KrYjCDYp9iq2KzYp9mH2YQg2KfZhNix2LPYp9mE2Kkg2K/ZiiDZiNmF2LQg2YfZitmI2LXZhNmDINit2KfYrNipINiq2KfZhtmKLjwvcD4KPHAgc3R5bGU9ImZvbnQtc2l6ZToxMXB4O2NvbG9yOiM5NGEzYjg7d29yZC1icmVhazpicmVhay1hbGw7bWFyZ2luOjE0cHggMCAwIj4ke2xpbmt9PC9wPmApOwogIGNvbnN0IHRleHQgPSBg2KPZg9mR2K8g2KXZitmF2YrZhNmDINi52LTYp9mGINmG2KjZhNi62YMg2KjZhtiy2YjZhCDYp9mE2LPYudixOlxuJHtsaW5rfWA7CiAgcmV0dXJuIHsgc3ViamVjdDogJ9ij2YPZkdivINil2YrZhdmK2YTZgyDigJQg2KrZhtio2YrZh9in2Kog2YbYstmI2YQg2KfZhNiz2LnYsSB8INij2LPYudin2LEg2KfZhNij2KzZh9iy2KknLCBodG1sLCB0ZXh0IH07Cn0KCmV4cG9ydCBmdW5jdGlvbiBkcm9wRW1haWwoeyBpdGVtcywgdG9rZW4gfSkgewogIGNvbnN0IG9uZSA9IGl0ZW1zLmxlbmd0aCA9PT0gMTsKICBjb25zdCBzdWJqZWN0ID0gb25lCiAgICA/IGDZhtiy2YQg2LPYudixICR7aXRlbXNbMF0ubmFtZX0g4oCUINio2YLZiSAke2ZtdChpdGVtc1swXS50byl9INisLtmFYAogICAgOiBg2YbYstmEINiz2LnYsSAke2l0ZW1zLmxlbmd0aH0g2KPYrNmH2LLYqSDZhdmGINin2YTZhdmB2LbZhNipYDsKICBjb25zdCByb3dzID0gaXRlbXMKICAgIC5tYXAoCiAgICAgIGl0ID0+IGA8dHI+CiAgPHRkIHN0eWxlPSJwYWRkaW5nOjEwcHggMDtib3JkZXItdG9wOjFweCBzb2xpZCAjZjFmNWY5O2ZvbnQtc2l6ZToxMy41cHg7bGluZS1oZWlnaHQ6MS42Ij4KICAgIDxhIGhyZWY9IiR7aXQudXJsfSIgc3R5bGU9ImNvbG9yOiMwZjE3MmE7dGV4dC1kZWNvcmF0aW9uOm5vbmU7Zm9udC13ZWlnaHQ6NzAwIj4ke2l0Lm5hbWV9PC9hPjxicj4KICAgIDxzcGFuIHN0eWxlPSJjb2xvcjojOTRhM2I4O2ZvbnQtc2l6ZToxMnB4Ij7Zg9in2YYgJHtmbXQoaXQuZnJvbSl9INisLtmFPC9zcGFuPgogICAgPHNwYW4gc3R5bGU9ImNvbG9yOiMxNTgwM2Q7Zm9udC13ZWlnaHQ6ODAwO2ZvbnQtc2l6ZToxNHB4Ij4gJm5ic3A72KjZgtmJICR7Zm10KGl0LnRvKX0g2Kwu2YU8L3NwYW4+CiAgICA8c3BhbiBzdHlsZT0iYmFja2dyb3VuZDojZGNmY2U3O2NvbG9yOiMxNTgwM2Q7Zm9udC1zaXplOjExcHg7Zm9udC13ZWlnaHQ6ODAwO2JvcmRlci1yYWRpdXM6N3B4O3BhZGRpbmc6MnB4IDZweCI+2YbYstmEICR7Zm10KGl0LmZyb20gLSBpdC50byl9PC9zcGFuPgogIDwvdGQ+CjwvdHI+YAogICAgKQogICAgLmpvaW4oJycpOwogIGNvbnN0IGxpbmsgPSBgJHtTSVRFfS8jZmF2PSR7aXRlbXMubWFwKGkgPT4gaS5pZCkuam9pbignLCcpfWA7CiAgY29uc3QgaHRtbCA9IHNoZWxsKGAKPHAgc3R5bGU9ImZvbnQtc2l6ZToxNHB4O2xpbmUtaGVpZ2h0OjEuODttYXJnaW46MCAwIDZweCI+JHtvbmUgPyAn2KzZh9in2LIg2YXZhiDYp9mE2YXZgdi22YTYqSDYs9i52LHZhyDZhtiy2YQ6JyA6ICfYo9is2YfYstipINmF2YYg2KfZhNmF2YHYttmE2Kkg2LPYudix2YfYpyDZhtiy2YQ6J308L3A+Cjx0YWJsZSBzdHlsZT0id2lkdGg6MTAwJTtib3JkZXItY29sbGFwc2U6Y29sbGFwc2UiPiR7cm93c308L3RhYmxlPgo8cCBzdHlsZT0idGV4dC1hbGlnbjpjZW50ZXI7bWFyZ2luOjE4cHggMCA2cHgiPjxhIGhyZWY9IiR7bGlua30iIHN0eWxlPSJkaXNwbGF5OmlubGluZS1ibG9jaztiYWNrZ3JvdW5kOiMwZjE3MmE7Y29sb3I6I2ZmZjt0ZXh0LWRlY29yYXRpb246bm9uZTtmb250LXdlaWdodDo3MDA7cGFkZGluZzoxMXB4IDIwcHg7Ym9yZGVyLXJhZGl1czoxMXB4Ij7Yp9mB2KrYrSDYp9mE2YXZgdi22YTYqTwvYT48L3A+CjxwIHN0eWxlPSJmb250LXNpemU6MTFweDtjb2xvcjojOTRhM2I4O3RleHQtYWxpZ246Y2VudGVyO21hcmdpbjoxMHB4IDAgMCI+2KfZhNij2LPYudin2LEg2KjYqtiq2LrZitixINmF2YYg2KfZhNmF2KrYp9is2LEg2YHZiiDYo9mKINmI2YLYqtiMINin2KrYo9mD2K8g2YXZhiDYtdmB2K3YqSDYp9mE2YXYqtis2LEg2YLYqNmEINmF2Kcg2KrYtNiq2LHZii48L3A+CjxwIHN0eWxlPSJmb250LXNpemU6MTFweDtjb2xvcjojOTRhM2I4O3RleHQtYWxpZ246Y2VudGVyO21hcmdpbjo2cHggMCAwIj48YSBocmVmPSIke1NJVEV9L2FwaS91bnN1Yj90PSR7dG9rZW59IiBzdHlsZT0iY29sb3I6Izk0YTNiOCI+2KXZhNi62KfYoSDYp9mE2KrZhtio2YrZh9in2Ko8L2E+PC9wPmApOwogIGNvbnN0IHRleHQgPQogICAgKG9uZSA/ICfYrNmH2KfYsiDZhdmGINin2YTZhdmB2LbZhNipINiz2LnYsdmHINmG2LLZhDpcblxuJyA6ICfYo9is2YfYstipINmF2YYg2KfZhNmF2YHYttmE2Kkg2LPYudix2YfYpyDZhtiy2YQ6XG5cbicpICsKICAgIGl0ZW1zLm1hcChpID0+IGAtICR7aS5uYW1lfTog2YPYp9mGICR7Zm10KGkuZnJvbSl9INisLtmF2Iwg2KjZgtmJICR7Zm10KGkudG8pfSDYrC7ZhVxuJHtpLnVybH1gKS5qb2luKCdcbicpICsKICAgIGBcblxu2KfZhNmF2YHYttmE2Kk6ICR7bGlua31cbtil2YTYutin2KEg2KfZhNiq2YbYqNmK2YfYp9iqOiAke1NJVEV9L2FwaS91bnN1Yj90PSR7dG9rZW59YDsKICByZXR1cm4geyBzdWJqZWN0LCBodG1sLCB0ZXh0IH07Cn0KCmV4cG9ydCBmdW5jdGlvbiB1bnN1YlBhZ2Uob2spIHsKICByZXR1cm4gYDwhZG9jdHlwZSBodG1sPjxodG1sIGxhbmc9ImFyIiBkaXI9InJ0bCI+PGhlYWQ+PG1ldGEgY2hhcnNldD0idXRmLTgiPjxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsaW5pdGlhbC1zY2FsZT0xIj48dGl0bGU+2KXZhNi62KfYoSDYp9mE2KrZhtio2YrZh9in2Ko8L3RpdGxlPjwvaGVhZD4KPGJvZHkgc3R5bGU9Im1hcmdpbjowO2JhY2tncm91bmQ6I2Y1ZjdmYTtmb250LWZhbWlseTpUYWhvbWEsQXJpYWwsc2Fucy1zZXJpZjtjb2xvcjojMGYxNzJhIj4KPGRpdiBzdHlsZT0ibWF4LXdpZHRoOjUyMHB4O21hcmdpbjo2MHB4IGF1dG87YmFja2dyb3VuZDojZmZmO2JvcmRlcjoxcHggc29saWQgI2UyZThmMDtib3JkZXItcmFkaXVzOjE2cHg7cGFkZGluZzoyNnB4O3RleHQtYWxpZ246Y2VudGVyIj4KPGRpdiBzdHlsZT0iZm9udC1zaXplOjE4cHg7Zm9udC13ZWlnaHQ6ODAwO21hcmdpbi1ib3R0b206MTBweCI+JHtvayA/ICfYp9iq2YTYutiqINin2YTYqtmG2KjZitmH2KfYqicgOiAn2KfZhNmE2YrZhtmDINmF2LQg2LXYp9mE2K0nfTwvZGl2Pgo8cCBzdHlsZT0iZm9udC1zaXplOjE0cHg7Y29sb3I6IzQ3NTU2OTtsaW5lLWhlaWdodDoxLjg7bWFyZ2luOjAgMCAxOHB4Ij4ke29rID8gJ9mF2LQg2YfZitmI2LXZhNmDINij2Yog2KXZitmF2YrZhCDYqtin2YbZiiDZhdmGINin2YTZhdmI2YLYuS4nIDogJ9mF2YLYr9ix2YbYp9i0INmG2YTYp9mC2Yog2KfZhNiq2LPYrNmK2YQg2K/Zhy4g2KzYsdmR2Kgg2KrYs9is2YQg2YXZhiDYtdmB2K3YqSDYp9mE2YXZgdi22YTYqSDYqtin2YbZii4nfTwvcD4KPGEgaHJlZj0iJHtTSVRFfSIgc3R5bGU9ImRpc3BsYXk6aW5saW5lLWJsb2NrO2JhY2tncm91bmQ6IzBmMTcyYTtjb2xvcjojZmZmO3RleHQtZGVjb3JhdGlvbjpub25lO2ZvbnQtd2VpZ2h0OjcwMDtwYWRkaW5nOjExcHggMjBweDtib3JkZXItcmFkaXVzOjExcHgiPtix2KzZiNi5INmE2YTZhdmI2YLYuTwvYT4KPC9kaXY+PC9ib2R5PjwvaHRtbD5gOwp9CgpleHBvcnQgZnVuY3Rpb24gY29uZmlybVBhZ2Uob2spIHsKICByZXR1cm4gYDwhZG9jdHlwZSBodG1sPjxodG1sIGxhbmc9ImFyIiBkaXI9InJ0bCI+PGhlYWQ+PG1ldGEgY2hhcnNldD0idXRmLTgiPjxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsaW5pdGlhbC1zY2FsZT0xIj48dGl0bGU+2KrYo9mD2YrYryDYp9mE2KXZitmF2YrZhDwvdGl0bGU+PC9oZWFkPgo8Ym9keSBzdHlsZT0ibWFyZ2luOjA7YmFja2dyb3VuZDojZjVmN2ZhO2ZvbnQtZmFtaWx5OlRhaG9tYSxBcmlhbCxzYW5zLXNlcmlmO2NvbG9yOiMwZjE3MmEiPgo8ZGl2IHN0eWxlPSJtYXgtd2lkdGg6NTIwcHg7bWFyZ2luOjYwcHggYXV0bztiYWNrZ3JvdW5kOiNmZmY7Ym9yZGVyOjFweCBzb2xpZCAjZTJlOGYwO2JvcmRlci1yYWRpdXM6MTZweDtwYWRkaW5nOjI2cHg7dGV4dC1hbGlnbjpjZW50ZXIiPgo8ZGl2IHN0eWxlPSJmb250LXNpemU6MThweDtmb250LXdlaWdodDo4MDA7bWFyZ2luLWJvdHRvbToxMHB4Ij4ke29rID8gJ9il2YrZhdmK2YTZgyDYp9iq2KPZg9ivIOKckycgOiAn2KfZhNmE2YrZhtmDINmF2LQg2LXYp9mE2K0nfTwvZGl2Pgo8cCBzdHlsZT0iZm9udC1zaXplOjE0cHg7Y29sb3I6IzQ3NTU2OTtsaW5lLWhlaWdodDoxLjg7bWFyZ2luOjAgMCAxOHB4Ij4ke29rID8gJ9mF2YYg2YfZhtinINmI2LHYp9mK2K3YjCDZhNmIINiz2LnYsSDYrNmH2KfYsiDZgdmKINin2YTZhdmB2LbZhNipINmG2LLZhNiMINmH2YrZiNi12YTZgyDYpdmK2YXZitmEINmI2KfYrdivINio2KfZhNiu2KjYsS4nIDogJ9mF2YLYr9ix2YbYp9i0INmG2YTYp9mC2Yog2KfZhNiq2LPYrNmK2YQg2K/Zhy4g2KzYsdmR2Kgg2KrYs9is2YQg2YXZhiDYtdmB2K3YqSDYp9mE2YXZgdi22YTYqSDYqtin2YbZii4nfTwvcD4KPGEgaHJlZj0iJHtTSVRFfSIgc3R5bGU9ImRpc3BsYXk6aW5saW5lLWJsb2NrO2JhY2tncm91bmQ6IzBmMTcyYTtjb2xvcjojZmZmO3RleHQtZGVjb3JhdGlvbjpub25lO2ZvbnQtd2VpZ2h0OjcwMDtwYWRkaW5nOjExcHggMjBweDtib3JkZXItcmFkaXVzOjExcHgiPtin2YHYqtitINin2YTZhdmI2YLYuTwvYT4KPC9kaXY+PC9ib2R5PjwvaHRtbD5gOwp9CgpleHBvcnQgeyBTSVRFIH07Cg=="}
+// Brevo transactional email (free plan, verified sender, no domain needed).
+const ENDPOINT = 'https://api.brevo.com/v3/smtp/email';
+
+export function mailEnabled() {
+  return !!process.env.BREVO_API_KEY;
+}
+
+const SITE = process.env.SITE_URL || 'https://as3ar-eg-9f3q7.vercel.app';
+const SENDER = process.env.BREVO_SENDER || 'beshoyhosny83@gmail.com';
+const SENDER_NAME = process.env.BREVO_SENDER_NAME || 'أسعار الأجهزة';
+const REPLY_TO = process.env.BREVO_REPLY_TO || 'beshoyhosny83@gmail.com';
+
+export async function sendMail({ to, subject, html, text }) {
+  if (!mailEnabled()) throw new Error('BREVO_API_KEY is not set');
+  const body = {
+    sender: { name: SENDER_NAME, email: SENDER },
+    replyTo: { name: SENDER_NAME, email: REPLY_TO },
+    to: [{ email: to }],
+    subject,
+    htmlContent: html,
+    textContent: text
+  };
+  const r = await fetch(ENDPOINT, {
+    method: 'POST',
+    headers: {
+      'api-key': process.env.BREVO_API_KEY,
+      'content-type': 'application/json',
+      accept: 'application/json'
+    },
+    body: JSON.stringify(body)
+  });
+  if (!r.ok) {
+    const t = await r.text();
+    throw new Error('brevo ' + r.status + ': ' + t.slice(0, 400));
+  }
+  return true;
+}
+
+const fmt = n => Number(n).toLocaleString('en-US');
+
+function shell(inner) {
+  return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body style="margin:0;padding:0;background:#f5f7fa;font-family:Tahoma,Arial,sans-serif;color:#0f172a">
+<div style="max-width:560px;margin:0 auto;padding:24px 16px">
+<div style="background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:22px">
+<div style="font-weight:800;font-size:18px;margin-bottom:14px">أسعار الأجهزة</div>
+${inner}
+</div>
+<div style="text-align:center;font-size:11px;color:#94a3b8;margin-top:14px">
+الموقع من تصميم بيشوي حسني · <a href="${SITE}" style="color:#64748b">as3ar-eg-9f3q7.vercel.app</a>
+</div>
+</div></body></html>`;
+}
+
+export function confirmEmail({ token }) {
+  const link = `${SITE}/api/confirm?t=${token}`;
+  const html = shell(`
+<p style="font-size:14px;line-height:1.8;margin:0 0 14px">سجّلت إيميلك عشان نبلغك لما سعر جهاز من المفضلة ينزل. دوس على الزرار ده عشان نأكد الإيميل ونبدأ.</p>
+<p style="text-align:center;margin:18px 0"><a href="${link}" style="display:inline-block;background:#0f172a;color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:11px">أكّد الإيميل</a></p>
+<p style="font-size:12px;color:#64748b;line-height:1.8;margin:0">لو مش انت اللي سجّلت، اتجاهل الرسالة دي ومش هيوصلك حاجة تاني.</p>
+<p style="font-size:11px;color:#94a3b8;word-break:break-all;margin:14px 0 0">${link}</p>`);
+  const text = `أكّد إيميلك عشان نبلغك بنزول السعر:\n${link}`;
+  return { subject: 'أكّد إيميلك — تنبيهات نزول السعر | أسعار الأجهزة', html, text };
+}
+
+export function dropEmail({ items, token }) {
+  const one = items.length === 1;
+  const subject = one
+    ? `نزل سعر ${items[0].name} — بقى ${fmt(items[0].to)} ج.م`
+    : `نزل سعر ${items.length} أجهزة من المفضلة`;
+  const rows = items
+    .map(
+      it => `<tr>
+  <td style="padding:10px 0;border-top:1px solid #f1f5f9;font-size:13.5px;line-height:1.6">
+    <a href="${it.url}" style="color:#0f172a;text-decoration:none;font-weight:700">${it.name}</a><br>
+    <span style="color:#94a3b8;font-size:12px">كان ${fmt(it.from)} ج.م</span>
+    <span style="color:#15803d;font-weight:800;font-size:14px"> &nbsp;بقى ${fmt(it.to)} ج.م</span>
+    <span style="background:#dcfce7;color:#15803d;font-size:11px;font-weight:800;border-radius:7px;padding:2px 6px">نزل ${fmt(it.from - it.to)}</span>
+  </td>
+</tr>`
+    )
+    .join('');
+  const link = `${SITE}/#fav=${items.map(i => i.id).join(',')}`;
+  const html = shell(`
+<p style="font-size:14px;line-height:1.8;margin:0 0 6px">${one ? 'جهاز من المفضلة سعره نزل:' : 'أجهزة من المفضلة سعرها نزل:'}</p>
+<table style="width:100%;border-collapse:collapse">${rows}</table>
+<p style="text-align:center;margin:18px 0 6px"><a href="${link}" style="display:inline-block;background:#0f172a;color:#fff;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:11px">افتح المفضلة</a></p>
+<p style="font-size:11px;color:#94a3b8;text-align:center;margin:10px 0 0">الأسعار بتتغير من المتاجر في أي وقت، اتأكد من صفحة المتجر قبل ما تشتري.</p>
+<p style="font-size:11px;color:#94a3b8;text-align:center;margin:6px 0 0"><a href="${SITE}/api/unsub?t=${token}" style="color:#94a3b8">إلغاء التنبيهات</a></p>`);
+  const text =
+    (one ? 'جهاز من المفضلة سعره نزل:\n\n' : 'أجهزة من المفضلة سعرها نزل:\n\n') +
+    items.map(i => `- ${i.name}: كان ${fmt(i.from)} ج.م، بقى ${fmt(i.to)} ج.م\n${i.url}`).join('\n') +
+    `\n\nالمفضلة: ${link}\nإلغاء التنبيهات: ${SITE}/api/unsub?t=${token}`;
+  return { subject, html, text };
+}
+
+export function unsubPage(ok) {
+  return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>إلغاء التنبيهات</title></head>
+<body style="margin:0;background:#f5f7fa;font-family:Tahoma,Arial,sans-serif;color:#0f172a">
+<div style="max-width:520px;margin:60px auto;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:26px;text-align:center">
+<div style="font-size:18px;font-weight:800;margin-bottom:10px">${ok ? 'اتلغت التنبيهات' : 'اللينك مش صالح'}</div>
+<p style="font-size:14px;color:#475569;line-height:1.8;margin:0 0 18px">${ok ? 'مش هيوصلك أي إيميل تاني من الموقع.' : 'مقدرناش نلاقي التسجيل ده. جرّب تسجل من صفحة المفضلة تاني.'}</p>
+<a href="${SITE}" style="display:inline-block;background:#0f172a;color:#fff;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:11px">رجوع للموقع</a>
+</div></body></html>`;
+}
+
+export function confirmPage(ok) {
+  return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تأكيد الإيميل</title></head>
+<body style="margin:0;background:#f5f7fa;font-family:Tahoma,Arial,sans-serif;color:#0f172a">
+<div style="max-width:520px;margin:60px auto;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:26px;text-align:center">
+<div style="font-size:18px;font-weight:800;margin-bottom:10px">${ok ? 'إيميلك اتأكد ✓' : 'اللينك مش صالح'}</div>
+<p style="font-size:14px;color:#475569;line-height:1.8;margin:0 0 18px">${ok ? 'من هنا ورايح، لو سعر جهاز في المفضلة نزل، هيوصلك إيميل واحد بالخبر.' : 'مقدرناش نلاقي التسجيل ده. جرّب تسجل من صفحة المفضلة تاني.'}</p>
+<a href="${SITE}" style="display:inline-block;background:#0f172a;color:#fff;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:11px">افتح الموقع</a>
+</div></body></html>`;
+}
+
+export { SITE };

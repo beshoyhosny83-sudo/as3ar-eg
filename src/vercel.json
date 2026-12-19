@@ -1,1 +1,8 @@
-{"data":"ewogICJjcm9ucyI6IFsKICAgIHsgInBhdGgiOiAiL2FwaS9jaGVjayIsICJzY2hlZHVsZSI6ICIwIDYgKiAqICoiIH0KICBdLAogICJmdW5jdGlvbnMiOiB7CiAgICAiYXBpL2NoZWNrLmpzIjogeyAibWF4RHVyYXRpb24iOiA2MCB9CiAgfQp9Cg=="}
+{
+  "crons": [
+    { "path": "/api/check", "schedule": "0 6 * * *" }
+  ],
+  "functions": {
+    "api/check.js": { "maxDuration": 60 }
+  }
+}
